@@ -227,4 +227,4 @@ From secure authentication and payments to fast, polished interfaces, I own the 
 
 ## 📄 More About Me
 
-👉 To know more about my complete professional background, please download my resume: [Resume_Sudip_Santra.pdf](https://github.com/user-attachments/files/35813319/Resume_Sudip_Santra.pdf)
+👉 To know more about my complete professional background, please download my resume: [Resume_Sudip_Santra.pdf](https://github.com/user-attachments/files/35814503/Resume_Sudip_Santra.pdf)
