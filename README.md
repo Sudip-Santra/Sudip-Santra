@@ -12,23 +12,23 @@ I design, build and ship production software end to end: architecture that scale
 
 Products I'm actively developing and shipping.
 
-<h4><img src="https://proposalkit.in/proposalkit-logo.png" alt="ProposalKit logo" height="24" style="vertical-align: middle;" /> ProposalKit · Proposal and invoice management SaaS</h4>
+<h4><img src="https://proposalkit.in/proposalkit-logo.png" alt="ProposalKit logo" height="24" align="absmiddle" />&nbsp; ProposalKit · Proposal and invoice management SaaS</h4>
+
+🔗 <a href="https://proposalkit.in/" target="_blank">proposalkit.in</a>
 
 A full-stack SaaS platform for creating and managing professional business proposals, service agreements, invoices and receipts. It streamlines client management, payment tracking and business paperwork through an intuitive interface built on a scalable architecture.
 
-🔗 <a href="https://proposalkit.in/" target="_blank"><b>proposalkit.in</b></a>
+<h4><img src="./assets/icons/cleenico.png" alt="Cleenico logo" height="24" align="absmiddle" />&nbsp; Cleenico · Clinic management software for doctors</h4>
 
-<h4><img src="./assets/icons/cleenico.png" alt="Cleenico logo" height="24" style="vertical-align: middle;" /> Cleenico · Clinic management software for doctors</h4>
+🔗 <a href="https://cleenico.com/" target="_blank">cleenico.com</a>
 
 Free clinic management software for doctors. Patient records, the full visit history and prescriptions printed on your own letterhead. Runs offline on a Windows PC or Mac, or on your clinic's own server for every device.
 
-🔗 <a href="https://cleenico.com/" target="_blank"><b>cleenico.com</b></a>
+<h4><img src="./assets/icons/leadlet.png" alt="Leadlet logo" height="24" align="absmiddle" />&nbsp; Leadlet · Lead capture Chrome extension</h4>
 
-<h4><img src="./assets/icons/leadlet.png" alt="Leadlet logo" height="24" style="vertical-align: middle;" /> Leadlet · Lead capture Chrome extension</h4>
+🔗 <a href="https://leadlet.cloud/" target="_blank">leadlet.cloud</a>
 
 A free Chrome extension for lead capture. Click it on any business website and it collects the name, phone numbers, emails and social profiles in one pass. Review them, save them, follow up.
-
-🔗 <a href="https://leadlet.cloud/" target="_blank"><b>leadlet.cloud</b></a>
 
 ---
 
