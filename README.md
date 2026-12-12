@@ -3,10 +3,32 @@
 <h3 align="center">Full-Stack Software Engineer · System Design · AI-Enabled Development</h3>
 
 <p align="center">
-I build production-grade software end to end, grounded in strong <b>system design fundamentals</b>: scalable architecture, clean APIs, and data models that hold up under real load.<br />
-As an <b>AI-enabled developer</b>, I bring LLMs and AI workflows into real products, and use AI tooling to ship faster without compromising on quality.<br />
-From secure authentication and payments to fast, polished interfaces, I own the full stack and deliver software built to last.
+I design, build and ship production software end to end: architecture that scales, APIs that stay clean, interfaces that feel fast. I put AI to work where it pays off, and I sweat the details that make software dependable: security, performance and code the next engineer can build on.
 </p>
+
+---
+
+## 🚀 Currently Building
+
+Products I'm actively developing and shipping.
+
+<h4><img src="https://proposalkit.in/proposalkit-logo.png" alt="ProposalKit logo" height="24" style="vertical-align: middle;" /> ProposalKit · Proposal and invoice management SaaS</h4>
+
+A full-stack SaaS platform for creating and managing professional business proposals, service agreements, invoices and receipts. It streamlines client management, payment tracking and business paperwork through an intuitive interface built on a scalable architecture.
+
+🔗 <a href="https://proposalkit.in/" target="_blank"><b>proposalkit.in</b></a>
+
+<h4><img src="./assets/icons/cleenico.png" alt="Cleenico logo" height="24" style="vertical-align: middle;" /> Cleenico · Clinic management software for doctors</h4>
+
+Free clinic management software for doctors. Patient records, the full visit history and prescriptions printed on your own letterhead. Runs offline on a Windows PC or Mac, or on your clinic's own server for every device.
+
+🔗 <a href="https://cleenico.com/" target="_blank"><b>cleenico.com</b></a>
+
+<h4><img src="./assets/icons/leadlet.png" alt="Leadlet logo" height="24" style="vertical-align: middle;" /> Leadlet · Lead capture Chrome extension</h4>
+
+A free Chrome extension for lead capture. Click it on any business website and it collects the name, phone numbers, emails and social profiles in one pass. Review them, save them, follow up.
+
+🔗 <a href="https://leadlet.cloud/" target="_blank"><b>leadlet.cloud</b></a>
 
 ---
 
@@ -210,18 +232,6 @@ From secure authentication and payments to fast, polished interfaces, I own the 
     </td>
   </tr>
 </table>
-
----
-
-## 🚀 Featured Project
-
-<h4><img src="https://proposalkit.in/proposalkit-logo.png" alt="ProposalKit Logo" height="28" style="vertical-align: middle;" /> ProposalKit - Proposal & Invoice Management SaaS</h4>
-
-🔗 <b>Project Link:</b> https://proposalkit.in/
-
-<p>
-<br> A full-stack SaaS platform for creating and managing professional business proposals, service agreements, invoices, and receipts. Designed to streamline client management, payment tracking, and business documentation through an intuitive interface and scalable application architecture.
-</p>
 
 ---
 
