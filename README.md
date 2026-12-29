@@ -237,4 +237,4 @@ A free Chrome extension for lead capture. Click it on any business website and i
 
 ## 📄 More About Me
 
-👉 To know more about my complete professional background, please download my resume: [Sudip_Santra_Resume.pdf](https://github.com/user-attachments/files/35906193/Sudip_Santra_Resume.pdf)
+👉 To know more about my complete professional background, please download my resume: [Sudip_Santra_Resume.pdf](https://github.com/user-attachments/files/36968916/Sudip_Santra_Resume.pdf)
