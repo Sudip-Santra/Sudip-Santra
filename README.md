@@ -37,9 +37,7 @@ A free Chrome extension for lead capture. Click it on any business website and i
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Sudip-Santra&theme=radical" width="100%" alt="GitHub profile summary" />
 </p>
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Sudip-Santra&theme=radical&hide_border=true" width="100%" alt="GitHub streak stats" />
-</p>
+
 
 ---
 
